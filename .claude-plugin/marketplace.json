@@ -1,0 +1,12 @@
+{
+  "name": "geniuschun-host-tools",
+  "description": "Small, plain-text Claude Code tools for rental hosts by geniuschun.",
+  "owner": { "name": "geniuschun" },
+  "plugins": [
+    {
+      "name": "guest-reply-checker",
+      "source": "./",
+      "description": "A read-only agent that checks a guest reply against your house rules and property notes."
+    }
+  ]
+}

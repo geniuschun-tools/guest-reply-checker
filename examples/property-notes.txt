@@ -1,0 +1,8 @@
+Maple Street Loft (made-up example)
+Check-in: from 4:00 PM
+Check-out: by 11:00 AM
+Late check-out: until 1:00 PM for $30, only if nobody arrives that day. Host confirms.
+Guests: 4 maximum
+Pets: one dog, $40 per stay
+Parking: one space behind the building
+Door code: 0000. Send it only on the day of arrival.
