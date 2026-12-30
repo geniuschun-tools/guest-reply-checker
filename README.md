@@ -1,4 +1,4 @@
-# Guest Reply Checker
+# Vacation Rental Guest Reply Checker
 
 Tell a guest 3 PM when check-in is 4 PM, and they'll be standing at the door at 3.
 

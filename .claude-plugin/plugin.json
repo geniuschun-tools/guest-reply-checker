@@ -1,7 +1,7 @@
 {
   "name": "guest-reply-checker",
-  "displayName": "Guest Reply Checker",
-  "version": "1.0.0",
+  "displayName": "Vacation Rental Guest Reply Checker",
+  "version": "1.0.1",
   "description": "For short-term and vacation rental hosts: checks a guest message reply against your house rules and property notes before you send it, and flags wrong times, fees and promises.",
   "author": { "name": "geniuschun" },
   "homepage": "https://geniuschun.gumroad.com/l/guest-reply-system",
